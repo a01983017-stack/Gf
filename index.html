@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Photo Gallery</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        .gallery { display: flex; flex-wrap: wrap; }
+        .gallery img { width: 200px; margin: 10px; border-radius: 10px; }
+        #surpriseGift { display: none; margin-top: 20px; font-size: 24px; color: green; }
+        button { font-size: 20px; padding: 10px 20px; }
+    </style>
+</head>
+<body>
+    <h1>Happy Birthday!</h1>
+    <div class="gallery">
+        <img src="birthday1.jpg" alt="Birthday Celebration 1">
+        <img src="birthday2.jpg" alt="Birthday Celebration 2">
+        <img src="birthday3.jpg" alt="Birthday Celebration 3">
+        <img src="birthday4.jpg" alt="Birthday Celebration 4">
+        <img src="birthday5.jpg" alt="Birthday Celebration 5">
+    </div>
+    <button onclick="showGift()">Reveal Surprise Gift</button>
+    <div id="surpriseGift">You just won a surprise party!</div>
+    <script>
+        function showGift() {
+            document.getElementById('surpriseGift').style.display = 'block';
+        }
+    </script>
+</body>
+</html>
